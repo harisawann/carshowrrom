@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime Motors - Car Booking</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body onload="runPageSetup()">
+
+    <!-- ========== NAVIGATION BAR ========== -->
+    <header class="navbar">
+        <div class="logo">Prime <span>Motors</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="cars.html">Cars</a>
+            <a href="booking.html">Booking</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- ========== BOOKING FORM ========== -->
+    <section class="section">
+        <h2>Book a Car</h2>
+
+        <div class="form-box">
+            <!-- onsubmit runs validateBooking(). If it returns false, the form is not sent -->
+            <form id="bookingForm" onsubmit="return validateBooking()">
+
+                <label for="customerName">Customer Name *</label>
+                <input type="text" id="customerName" placeholder="Enter your full name">
+
+                <label for="phone">Phone Number *</label>
+                <input type="text" id="phone" placeholder="e.g. 03001234567">
+
+                <label for="email">Email Address *</label>
+                <input type="text" id="email" placeholder="e.g. name@example.com">
+
+                <label for="carSelect">Select Car *</label>
+                <select id="carSelect">
+                    <option value="">-- Choose a car --</option>
+                    <option value="Toyota Corolla Altis">Toyota Corolla Altis</option>
+                    <option value="Honda Civic RS">Honda Civic RS</option>
+                    <option value="Suzuki Swift">Suzuki Swift</option>
+                    <option value="Hyundai Tucson">Hyundai Tucson</option>
+                    <option value="KIA Sportage">KIA Sportage</option>
+                    <option value="Toyota Fortuner">Toyota Fortuner</option>
+                </select>
+
+                <label for="bookingDate">Booking Date *</label>
+                <input type="date" id="bookingDate">
+
+                <label for="message">Message (optional)</label>
+                <textarea id="message" rows="4" placeholder="Any extra information..."></textarea>
+
+                <button type="submit" class="btn">Submit Booking</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <p>&copy; <span id="footerYear">2026</span> Prime Motors. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

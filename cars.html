@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime Motors - Available Cars</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body onload="runPageSetup()">
+
+    <!-- ========== NAVIGATION BAR ========== -->
+    <header class="navbar">
+        <div class="logo">Prime <span>Motors</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="cars.html">Cars</a>
+            <a href="booking.html">Booking</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- ========== CARS SECTION ========== -->
+    <section class="section">
+        <h2>Available Cars</h2>
+        <!-- JavaScript will write the number of cars here -->
+        <p id="carCount" class="count-text"></p>
+
+        <div class="car-grid">
+
+            <!-- Each car is a "car-card". The button calls a JavaScript function -->
+            <div class="car-card">
+                <img src="images/car1.jpg" alt="Toyota Corolla">
+                <div class="car-info">
+                    <h3>Toyota Corolla Altis</h3>
+                    <p class="year">Model: 2023</p>
+                    <p class="price">Rs. 8,500,000</p>
+                    <p>Comfortable family sedan with good fuel average.</p>
+                    <button class="btn-small" onclick="showCarDetails('Toyota Corolla Altis', 8500000)">View Details</button>
+                </div>
+            </div>
+
+            <div class="car-card">
+                <img src="images/car2.jpg" alt="Honda Civic">
+                <div class="car-info">
+                    <h3>Honda Civic RS</h3>
+                    <p class="year">Model: 2023</p>
+                    <p class="price">Rs. 9,800,000</p>
+                    <p>Sporty sedan with a turbo engine and modern features.</p>
+                    <button class="btn-small" onclick="showCarDetails('Honda Civic RS', 9800000)">View Details</button>
+                </div>
+            </div>
+
+            <div class="car-card">
+                <img src="images/car3.jpg" alt="Suzuki Swift">
+                <div class="car-info">
+                    <h3>Suzuki Swift</h3>
+                    <p class="year">Model: 2022</p>
+                    <p class="price">Rs. 4,200,000</p>
+                    <p>Small, easy-to-drive hatchback, great for the city.</p>
+                    <button class="btn-small" onclick="showCarDetails('Suzuki Swift', 4200000)">View Details</button>
+                </div>
+            </div>
+
+            <div class="car-card">
+                <img src="images/car4.jpg" alt="Hyundai Tucson">
+                <div class="car-info">
+                    <h3>Hyundai Tucson</h3>
+                    <p class="year">Model: 2023</p>
+                    <p class="price">Rs. 11,500,000</p>
+                    <p>Stylish SUV with a spacious interior and strong safety.</p>
+                    <button class="btn-small" onclick="showCarDetails('Hyundai Tucson', 11500000)">View Details</button>
+                </div>
+            </div>
+
+            <div class="car-card">
+                <img src="images/car5.jpg" alt="KIA Sportage">
+                <div class="car-info">
+                    <h3>KIA Sportage</h3>
+                    <p class="year">Model: 2022</p>
+                    <p class="price">Rs. 9,900,000</p>
+                    <p>Popular SUV with a smooth ride and a modern look.</p>
+                    <button class="btn-small" onclick="showCarDetails('KIA Sportage', 9900000)">View Details</button>
+                </div>
+            </div>
+
+            <div class="car-card">
+                <img src="images/car6.jpg" alt="Toyota Fortuner">
+                <div class="car-info">
+                    <h3>Toyota Fortuner</h3>
+                    <p class="year">Model: 2022</p>
+                    <p class="price">Rs. 14,500,000</p>
+                    <p>Powerful 7-seater SUV, ideal for long trips and rough roads.</p>
+                    <button class="btn-small" onclick="showCarDetails('Toyota Fortuner', 14500000)">View Details</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <p>&copy; <span id="footerYear">2026</span> Prime Motors. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
